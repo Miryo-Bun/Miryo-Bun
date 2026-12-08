@@ -2,6 +2,8 @@
 
 # 💗 Miryo Bun
 
+[🇷🇺 Русский](README.ru.md) · [🇺🇸 English](README.md)
+
 ### Founder of MiryoLove · Independent Developer · Designer
 
 **Freedom through technology.**
@@ -9,11 +11,6 @@
 [![MiryoLove](https://img.shields.io/badge/MIRYOLOVE-EC4899?style=for-the-badge&labelColor=18181B)](https://miryolove.org)
 [![MiryoLove AI](https://img.shields.io/badge/MIRYOLOVE_AI-EC4899?style=for-the-badge&labelColor=18181B)](https://huggingface.co/MiryoBun)
 [![Open Source](https://img.shields.io/badge/OPEN_SOURCE-EC4899?style=for-the-badge&labelColor=18181B)](https://github.com/Miryo-Bun)
-[![Independent Development](https://img.shields.io/badge/INDEPENDENT_DEVELOPMENT-EC4899?style=for-the-badge&labelColor=18181B)](https://github.com/Miryo-Bun)
-
-[![Website](https://img.shields.io/badge/WEBSITE-miryolove.org-EC4899?style=flat-square&logo=firefox&logoColor=white)](https://miryolove.org)
-[![GitHub](https://img.shields.io/badge/GITHUB-Miryo--Bun-EC4899?style=flat-square&logo=github&logoColor=white)](https://github.com/Miryo-Bun)
-[![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-MiryoBun-EC4899?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/MiryoBun)
 
 </div>
 
@@ -47,7 +44,7 @@ MiryoLove is built around technological independence, open-source principles and
 - **Web Technologies:** independent web platforms and infrastructure.
 - **Open Source:** software freedom and the ability to study, modify and distribute software.
 
-Official website: https://miryolove.org
+Official website: [miryolove.org](https://miryolove.org)
 
 ## 🚀 Projects
 
@@ -75,20 +72,15 @@ An AI language model developed for the MiryoLove ecosystem.
 
 <div align="center">
 
-<img src="Go.webp" height="65" alt="Go" />
-&nbsp;&nbsp;
-<img src="Python.webp" height="65" alt="Python" />
-&nbsp;&nbsp;
-<img src="TypeScript.webp" height="65" alt="TypeScript" />
-&nbsp;&nbsp;
+<img src="Go.webp" height="65" alt="Go" /> &nbsp;&nbsp;
+<img src="Python.webp" height="65" alt="Python" /> &nbsp;&nbsp;
+<img src="TypeScript.webp" height="65" alt="TypeScript" /> &nbsp;&nbsp;
 <img src="JavaScript.png" height="65" alt="JavaScript" />
 
 <br/><br/>
 
-<img src="HTML.webp" height="65" alt="HTML" />
-&nbsp;&nbsp;
-<img src="CSS.webp" height="65" alt="CSS" />
-&nbsp;&nbsp;
+<img src="HTML.webp" height="65" alt="HTML" /> &nbsp;&nbsp;
+<img src="CSS.webp" height="65" alt="CSS" /> &nbsp;&nbsp;
 <img src="PostgreSQL.webp" height="65" alt="PostgreSQL" />
 
 <br/><br/>
@@ -129,21 +121,21 @@ An AI language model developed for the MiryoLove ecosystem.
 
 ### 💗 MiryoLove
 
-[![Website](https://img.shields.io/badge/Official_Website-EC4899?style=for-the-badge&logo=firefox&logoColor=white)](https://miryolove.org)
+[![Website](https://img.shields.io/badge/WEBSITE-EC4899?style=for-the-badge&logo=firefox&logoColor=white)](https://miryolove.org)
 
 ### 💻 GitHub
 
-[![GitHub](https://img.shields.io/badge/GitHub_Miryo--Bun-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miryo-Bun)
+[![GitHub](https://img.shields.io/badge/GITHUB-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miryo-Bun)
 
 ### 🤗 Hugging Face
 
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face_MiryoBun-EC4899?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/MiryoBun)
+[![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-EC4899?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/MiryoBun)
 
 ### 💬 Community
 
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-EC4899?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/bwR8sqx3mm)
+[![Discord](https://img.shields.io/badge/DISCORD-EC4899?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/bwR8sqx3mm)
 
-[![Telegram](https://img.shields.io/badge/Telegram-MiryoLove-EC4899?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MiryoLove)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-EC4899?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MiryoLove)
 
 </div>
 
