@@ -81,7 +81,8 @@
 
 <img src="HTML.webp" height="65" alt="HTML" /> &nbsp;&nbsp;
 <img src="CSS.webp" height="65" alt="CSS" /> &nbsp;&nbsp;
-<img src="PostgreSQL.webp" height="65" alt="PostgreSQL" />
+<img src="PostgreSQL.webp" height="65" alt="PostgreSQL" /> &nbsp;&nbsp;
+<img src="Docker.png" height="65" alt="Docker" />
 
 <br/><br/>
 
