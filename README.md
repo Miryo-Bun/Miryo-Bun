@@ -2,7 +2,7 @@
 
 # 💗 Miryo Bun
 
-[🇷🇺 Русский](README.ru.md) · [🇺🇸 English](README.md)
+🇺🇸 English · [🇫🇷 Français](README.fr.md) · [🇷🇺 Русский](README.ru.md)
 
 ### Founder of MiryoLove · Independent Developer · Designer
 
